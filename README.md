@@ -2,7 +2,7 @@
 
 **Group 23 · ZHENG Yaoxian, CHEN Yulang, TSUI Ho Yau**
 
-Open [Trade1_Submission_Report.pdf](Trade1_Submission_Report.pdf) for the experiment design, results and limits. [Trade1_Final_Presentation.pptx](Trade1_Final_Presentation.pptx) contains the four-slide presentation with speaker notes. This package integrates the BTC/ETH backtest, reusable market-data format, artifact commitments, selective disclosure, preregistration and performance audit.
+This package integrates the BTC/ETH backtest, reusable market-data format, artifact commitments, selective disclosure, preregistration and performance audit.
 
 Here to edit or download Slide: https://canva.link/pxrzcga0z29wkj4
 
