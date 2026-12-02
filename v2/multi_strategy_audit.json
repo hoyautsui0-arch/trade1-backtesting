@@ -1,0 +1,40 @@
+{
+  "backtest": {
+    "benchmark_return": -0.17237811179081564,
+    "end": "2026-11-16",
+    "excess_return": 0.17213733946932253,
+    "start": "2026-11-02",
+    "strategy_max_drawdown": -0.0004061017496157504,
+    "strategy_return": -0.00024077232149311012
+  },
+  "baseline_registry": {
+    "chain_id": 31337,
+    "experimentId": "yahoo-multi-full",
+    "manifest_hash": "0x1886ceb7983c2b7c09eba7ffffa71d4fa4cb23b710dd2ac7c80a2a32e7fd6d6e",
+    "ok": true,
+    "registered_at_unix": 1796118414,
+    "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "scope": "code-withheld",
+    "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+  },
+  "benchmark": "buy_and_hold",
+  "decay_signal": true,
+  "decay_threshold": 0.05,
+  "excess_return_change": -0.45213733946932255,
+  "format": "trade1.performance-audit.v1",
+  "forward": {
+    "benchmark_return": 0.0,
+    "end": "2026-12-16",
+    "excess_return": -0.28,
+    "mode": "synthetic",
+    "nav_sha256": "0xd92b71eba2b8e679503de620e8825e274663ce89625758dfa42caf25524e4366",
+    "source": "Synthetic decline fixture",
+    "start": "2026-12-02",
+    "strategy_max_drawdown": -0.28,
+    "strategy_return": -0.28
+  },
+  "registered_backtest_end": "2026-11-16",
+  "registration_precedes_forward_window": true,
+  "return_intervals": 14,
+  "strategy": "equal_mix"
+}

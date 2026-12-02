@@ -1,0 +1,169 @@
+{
+  "cases": {
+    "changed_fee": {
+      "expected_rejection": "evaluation_rules_changed",
+      "integrity": {
+        "chain_id": 31337,
+        "experimentId": "result-changed_fee",
+        "manifest_hash": "0x00435fc9e950e77d738f47e0bd00d3dcda4f89301da75186b75398c61fd6de4d",
+        "ok": true,
+        "registered_at_unix": 1794700809,
+        "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "omitted_window": null,
+      "passed": true,
+      "protocol_tx": "0x2164c756c587941be64426b35179118ca8fac39a84e06d84b45418aba9760d5b",
+      "protocol_verification": {
+        "errors": [
+          "evaluation_rules_changed"
+        ],
+        "ok": false,
+        "protocol_id": "plan-changed_fee",
+        "protocol_timestamp": 1524182403,
+        "result": {
+          "chain_id": 31337,
+          "experimentId": "result-changed_fee",
+          "manifest_hash": "0x00435fc9e950e77d738f47e0bd00d3dcda4f89301da75186b75398c61fd6de4d",
+          "ok": true,
+          "registered_at_unix": 1794700809,
+          "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "scope": "full",
+          "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+        }
+      },
+      "result_tx": "0xe06949cfd32a57d77b4af055ac263c6729f613b992c690ddc1eee4d225f0e9ad"
+    },
+    "clean": {
+      "expected_rejection": null,
+      "integrity": {
+        "chain_id": 31337,
+        "experimentId": "result-clean",
+        "manifest_hash": "0x50af81fa91a9168e46d65b187873460b806681085dd6618f6507e961cd3c5c92",
+        "ok": true,
+        "registered_at_unix": 1794700808,
+        "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "omitted_window": null,
+      "passed": true,
+      "protocol_tx": "0x8cb80e90aaea9a26b416b2525f94b6fb40238e4a2d6ed48fbbdd9a202c681870",
+      "protocol_verification": {
+        "errors": [],
+        "ok": true,
+        "protocol_id": "plan-clean",
+        "protocol_timestamp": 1524182402,
+        "result": {
+          "chain_id": 31337,
+          "experimentId": "result-clean",
+          "manifest_hash": "0x50af81fa91a9168e46d65b187873460b806681085dd6618f6507e961cd3c5c92",
+          "ok": true,
+          "registered_at_unix": 1794700808,
+          "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "scope": "full",
+          "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+        }
+      },
+      "result_tx": "0x9faea0e250fdf2969554022d853e5ecac046313b16d863fe1fb64ca235295138"
+    },
+    "late_protocol": {
+      "expected_rejection": "protocol_registered_late",
+      "integrity": {
+        "chain_id": 31337,
+        "experimentId": "result-late_protocol",
+        "manifest_hash": "0x401083a04a700b754746af2e125b60bd33124507a0f3b14c4e2ac4dabfd83975",
+        "ok": true,
+        "registered_at_unix": 1794700812,
+        "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "omitted_window": null,
+      "passed": true,
+      "protocol_tx": "0x588a2fe59d6bca485ccc2680b8224b581c3df53560eb93a05bef2fa77881968e",
+      "protocol_verification": {
+        "errors": [
+          "protocol_registered_late"
+        ],
+        "ok": false,
+        "protocol_id": "plan-late_protocol",
+        "protocol_timestamp": 1794700802,
+        "result": {
+          "chain_id": 31337,
+          "experimentId": "result-late_protocol",
+          "manifest_hash": "0x401083a04a700b754746af2e125b60bd33124507a0f3b14c4e2ac4dabfd83975",
+          "ok": true,
+          "registered_at_unix": 1794700812,
+          "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "scope": "full",
+          "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+        }
+      },
+      "result_tx": "0x48f15ed5ea6442957f5c0fa91579c66c9a29f1acc380d20edd41d9a83b641384"
+    },
+    "missing_window_file": {
+      "expected_rejection": "walk_forward_windows.json",
+      "integrity": {
+        "error": "ValueError: File missing or hash mismatch: walk_forward_windows.json",
+        "ok": false
+      },
+      "omitted_window": null,
+      "passed": true,
+      "protocol_tx": "0x7867511f9da28f54bbe65375c307c75899a9b3e81f9621fde5753ac6a0ed372c",
+      "protocol_verification": {
+        "error": "ValueError: File missing or hash mismatch: walk_forward_windows.json",
+        "ok": false
+      },
+      "result_tx": "0xa8fb49a45ce8204ddf1b3769acbd26028f86577de3f7406a2d3943e9c283efc3"
+    },
+    "omitted_losing_window": {
+      "expected_rejection": "test_schedule_incomplete_or_changed",
+      "integrity": {
+        "chain_id": 31337,
+        "experimentId": "result-omitted_losing_window",
+        "manifest_hash": "0x131c88fdafbe3d81b2fc642b2f7ff32d6e23d2b2be13802d9e4ad83a316408ee",
+        "ok": true,
+        "registered_at_unix": 1794700810,
+        "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "omitted_window": {
+        "avg_turnover": 0.05168203557105289,
+        "excess_return": 0.0050864127378651425,
+        "fold": 15,
+        "max_drawdown": -0.22222105797747704,
+        "scenario": "base",
+        "strategy": "rolling_ma",
+        "total_return": -0.2028426188710335
+      },
+      "passed": true,
+      "protocol_tx": "0x59efaa0fe3a167d653dce7a6e61fef27d057d415cde1a166390c5b8a744990a4",
+      "protocol_verification": {
+        "errors": [
+          "test_schedule_incomplete_or_changed",
+          "incomplete_metrics_grid"
+        ],
+        "ok": false,
+        "protocol_id": "plan-omitted_losing_window",
+        "protocol_timestamp": 1524182404,
+        "result": {
+          "chain_id": 31337,
+          "experimentId": "result-omitted_losing_window",
+          "manifest_hash": "0x131c88fdafbe3d81b2fc642b2f7ff32d6e23d2b2be13802d9e4ad83a316408ee",
+          "ok": true,
+          "registered_at_unix": 1794700810,
+          "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+          "scope": "full",
+          "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+        }
+      },
+      "result_tx": "0xcd5c24613cad88a01447ad2f03dcc77ba43e0c70a9892c1105d1174369adfa0c"
+    }
+  },
+  "chain_id": 31337,
+  "clock": "Simulated local Hardhat clock",
+  "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+}

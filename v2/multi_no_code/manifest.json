@@ -1,0 +1,14 @@
+{
+  "data_schema": "trade1.daily-close.v1",
+  "experimentId": "yahoo-multi-no-code",
+  "files": {
+    "data/market.csv": "0xb32f679a83bb856c8c7b9ba977f2ad048d920f69b6d983f97c7347dc9e805f8d",
+    "deps.json": "0x28b25a4fd0e95bf97c4f6d7241581c225772d682086a4f42a60717f279b17fcb",
+    "equity_curve.csv": "0xb4d2c6c0df9ae6739c82cf2828eec552b0386205bced9dc04cad503ce31158ae",
+    "metrics.json": "0x5837af0f06c32cf01ce2d5fc71f9e8bccace13059fb65e017d50e848806fd4a0",
+    "params.json": "0x00b46cfbcc0f715125b0ed562de10f4827108827ee59b64163bcf4f298e7f842",
+    "trades.csv": "0xcaa687fb2afa5fd63ac360b06f1034b8915cf5fb1485b9728d78e1f3201f347b"
+  },
+  "format": "trade1.experiment.v2",
+  "scope": "no-code"
+}

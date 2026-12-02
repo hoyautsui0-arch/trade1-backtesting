@@ -1,0 +1,30 @@
+{
+  "source": "Yahoo Finance chart API",
+  "timezone": "UTC",
+  "symbols": {
+    "BTC-USD": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?period1=1514764800&period2=1794787200&interval=1d",
+      "raw_sha256": "b9c6609e3aa4b844e3e3f552867ec9ccb41e3eb5f46bf3a1a34788c261711037"
+    },
+    "ETH-USD": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?period1=1514764800&period2=1794787200&interval=1d",
+      "raw_sha256": "72ec393d60c092d38203c7732c7fb899e9be4ba05c987ba014f9b079dd55d08a"
+    }
+  },
+  "datasets": {
+    "yahoo_daily_btc_eth.csv": {
+      "start": "2018-01-01",
+      "end": "2026-11-16",
+      "paired_days": 3242,
+      "missing_paired_days": 0,
+      "sha256": "b32f679a83bb856c8c7b9ba977f2ad048d920f69b6d983f97c7347dc9e805f8d"
+    },
+    "yahoo_before_original.csv": {
+      "start": "2018-01-01",
+      "end": "2025-11-15",
+      "paired_days": 2876,
+      "missing_paired_days": 0,
+      "sha256": "ea19c0ea6903893c96e118f5c594fc4fa9decbaaa5c4213a63b33a55fc6c9c86"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backtest": {
+    "benchmark_return": 0.08438027896662503,
+    "end": "2026-10-05",
+    "excess_return": -0.0006212256601714206,
+    "start": "2026-08-26",
+    "strategy_max_drawdown": -0.056546754937550014,
+    "strategy_return": 0.08375905330645361
+  },
+  "baseline_registry": {
+    "chain_id": 31337,
+    "experimentId": "paper-replay-baseline",
+    "manifest_hash": "0xf8367fda28dca980d70fb35c31b0e49a40b345c403a8fdfe4cd0f3df363e96cb",
+    "ok": true,
+    "registered_at_unix": 1791288001,
+    "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "scope": "full",
+    "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+  },
+  "baseline_transaction_hash": "0xb9ac79e9e7992962e92eaae58d1f50994face4c01e5638799d07a999b8294058",
+  "benchmark": "buy_and_hold",
+  "clock": "Simulated local Hardhat clock",
+  "decay_signal": false,
+  "decay_threshold": 0.05,
+  "evaluation_type": "retrospective_holdout_replay",
+  "excess_return_change": 0.1993425188353406,
+  "executed_at_utc": "2026-12-02T07:03:43.037263+00:00",
+  "format": "trade1.performance-audit.v1",
+  "forward": {
+    "benchmark_return": -0.2361266998561492,
+    "end": "2026-11-16",
+    "excess_return": 0.19872129317516918,
+    "mode": "paper",
+    "nav_sha256": "0x34737ff6901fb69f24cfd1e601f446b295df867f1ef61f4c202fc05b140f1d5b",
+    "source": "Frozen Yahoo Finance BTC/USD and ETH/USD daily UTC closes; retrospectively simulated fills, no broker execution",
+    "start": "2026-10-07",
+    "strategy_max_drawdown": -0.05943761930514169,
+    "strategy_return": -0.037405406680980025
+  },
+  "holdout_market_sha256": "0x3fe27823ee6d2815741a5dc1e2dd84b0b521689b1b9a987ae4fb26d41c375570",
+  "plan_hash": "0x33b32b71d760979cb73f06c9b78782df245faa55322622389baaae8fb7c98f66",
+  "plan_registered_at_utc": "2026-10-06T12:00:02+00:00",
+  "plan_transaction_hash": "0xaf802668217a50d951bcd7a0843830de8e0492efc446a557c5aa7b5824e537dd",
+  "prospective_observations": false,
+  "registered_backtest_end": "2026-10-05",
+  "registration_precedes_forward_window": true,
+  "return_intervals": 40,
+  "strategy": "rolling_ma"
+}

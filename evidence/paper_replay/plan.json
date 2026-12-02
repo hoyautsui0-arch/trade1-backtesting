@@ -1,0 +1,32 @@
+{
+  "baseline_manifest_hash": "0xf8367fda28dca980d70fb35c31b0e49a40b345c403a8fdfe4cd0f3df363e96cb",
+  "baseline_market_end": "2026-10-05",
+  "benchmark": "Enter 50/50 BTC/ETH once, then hold units",
+  "clock": "Simulated local Hardhat clock",
+  "commission_bps": 10,
+  "data_source": "Frozen Yahoo Finance BTC/USD and ETH/USD daily UTC closes",
+  "first_fill_date": "2026-10-08",
+  "format": "trade1.historical-paper-replay.v1",
+  "implementation_sha256": "0xbc739aedcee9bea747bc382f6ea90a06ce1fd917e815e81495fe38ca24f3cd96",
+  "initial_nav": 1.0,
+  "last_mark": "2026-11-16",
+  "protocol_id": "paper-replay-plan",
+  "selected_ma": [
+    15,
+    45
+  ],
+  "selection_rule": "Highest net training return; ties choose the smallest MA pair",
+  "signal_and_fill": "Previous UTC daily close signal; current UTC daily close fill",
+  "slippage_bps": 5,
+  "starting_cash_mark": "2026-10-07",
+  "strategy": "rolling_ma",
+  "threshold": 0.05,
+  "training_end": "2026-10-05",
+  "training_net_returns": {
+    "10/30": 0.2399800118193054,
+    "15/45": 0.4170642872024066,
+    "20/60": 0.3650518124510673,
+    "5/20": 0.07625596602176477
+  },
+  "training_start": "2026-06-08"
+}

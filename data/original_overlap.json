@@ -1,0 +1,24 @@
+{
+  "original_metadata": {
+    "source": "yahoo_finance_1y",
+    "start": "2025-11-16",
+    "end": "2026-11-16",
+    "n_rows": 365
+  },
+  "matching_paired_days": 364,
+  "missing_original_dates": [
+    "2026-11-15"
+  ],
+  "revised_dates": {
+    "2026-11-16": {
+      "original": {
+        "btc": 64895.30859375,
+        "eth": 1820.6300048828125
+      },
+      "new_download": {
+        "btc": 64855.84375,
+        "eth": 1819.27587890625
+      }
+    }
+  }
+}

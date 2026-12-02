@@ -1,0 +1,32 @@
+{
+  "data_schema": "trade1.daily-close.v1",
+  "experimentId": "paper-replay-baseline",
+  "files": {
+    "code/anchor.py": "0x5309e9bfedbf1f277d58e11611ef7e50795fe1bfb8a1758eb6820ddb40ecc9c4",
+    "code/app_streamlit.py": "0x4b6f50ced12bb210fa4e0b8ffaca6c8efb3e6c48d3795677ec2c9c16fcc5f1b6",
+    "code/audit_performance.py": "0x567a5dc4970eedd2feefa7500cc75c513a319ba9a1324f3478cb06d70ec1f64f",
+    "code/backtest.py": "0x863ad01a60a7bf47c8fd904a9588f67500246f8dc02ebaedbeb4ca2b4e871200",
+    "code/dashboard.py": "0xd8b5170846b9e572bd2825e644d0b392a999184b99126f81d0faac00095df52d",
+    "code/fetch_prices.py": "0x3d6fbb2ac8bd1aad1dea563bbef2c32ba04550b68fb1d0947b0236e138546653",
+    "code/market_data.py": "0x875d3b3cd1a464bcb469da471ada2630500465e67edb82e996ffba7bd8a4e0a8",
+    "code/package_experiment.py": "0x641fb58c6d3467c354a440913dd97ae3191aebcc425c592966d0f0518cd000db",
+    "code/plot_results.py": "0xe4ebbe0c55fac0f735c363fb6a5356047df8e02be1ee4a8987318888b3fb989e",
+    "code/registry_v2.py": "0x4cacb86e97fce7b9443db374df84e6e0715864da66e2674e23dff083df6c1d95",
+    "code/reproduce.py": "0xf4a62beba0728387ed5a70e6b46be476062df9104026f106f55b79f9f5b74ccb",
+    "code/run_prototype.py": "0x4ca817bbda0d5c83f40889550d0976c77b087d95656e233069cb4a70785a14ce",
+    "code/sepolia_anchor.py": "0x9db25b1e3417573ed19b703682a7c397d771862de0af434c8793e57ce0968e0b",
+    "code/trade1_v2.py": "0x9d971b1f55263cd2d76edf9f9d61b3aee98b3ce952dd855e1dae00bc9fad944f",
+    "code/verify.py": "0x102259f64f23c5f00d5db8bed62d8734248997a400ed9f577bd440399affc845",
+    "code/verify_cases.py": "0x58f6dd25309c72db3f71abc60df92c9eba3bf26c11b17aed84899d4be101e9fd",
+    "code/walkforward.py": "0x72be6a2798f4e1e15d442c14458ea34fd5f7fd342b807dcdefda50781084897b",
+    "data/market.csv": "0x19bb2d6d2b1fda3a517a457711c4900fc4ce8b3ccb1a90b13eba50af9e5defa9",
+    "deps.json": "0xd441751a2cc4b8d3149f959aed74b55736e12ae5769a0c64c3811fb10006c0b0",
+    "equity_curve.csv": "0x2e9c5422ac92a689a42b9bff8ba3d54777912e41d09b31b708afbdc2a3c77e5b",
+    "metrics.json": "0xa6eecd3c231e36aa01cd131f65058a258ce3b811fb15dd76408aaed4915ad738",
+    "params.json": "0x50ae24c5630b2f2d9e0960aeb9edd90cceecc3efa0c400817a7a2455bcd3c52c",
+    "trades.csv": "0xe3c704f1b14500a49b036699c7fb135fc8a27c26a55979a6a89f460298ac0bca",
+    "walk_forward_windows.json": "0xd213402b0c171d5a888500fcb962ce65a7fa7a5231a8c768522b5d60c07b8b93"
+  },
+  "format": "trade1.experiment.v2",
+  "scope": "full"
+}

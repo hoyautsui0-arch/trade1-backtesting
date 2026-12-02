@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "final_clean": true,
+  "cases": [
+    {
+      "name": "clean_package",
+      "ok": true,
+      "detail": {
+        "manifest_ok": true,
+        "categories": [
+          "dataHash",
+          "codeHash",
+          "paramsHash",
+          "logsHash",
+          "resultsHash"
+        ]
+      }
+    },
+    {
+      "name": "tamper_trades.csv",
+      "ok": true,
+      "expected_category": "logsHash",
+      "category_hit": true,
+      "file_hit": true,
+      "mismatches": [
+        {
+          "file": "trades.csv",
+          "reason": "hash_mismatch",
+          "expected": "0xc164b5291dfd806dbdbbfe898c0b936a330027eebc1b28f28bf6d99e5e300ef2",
+          "actual": "0xe3b6458203218e68733ad1c3dd54edbd2b474a5ccbefafd45dc488a03ba05197"
+        }
+      ]
+    },
+    {
+      "name": "tamper_params.json",
+      "ok": true,
+      "expected_category": "paramsHash",
+      "category_hit": true,
+      "file_hit": true,
+      "mismatches": [
+        {
+          "file": "params.json",
+          "reason": "hash_mismatch",
+          "expected": "0x1ad6ea1a6318a322c0bd4fb913e986751b3ef713a3fb4c292abc63b43ebdef8c",
+          "actual": "0x303e73978d68abf7ff7344462666c333e48a3e08b027e1b5395615765723f54b"
+        }
+      ]
+    },
+    {
+      "name": "tamper_data_btc_eth_daily.csv",
+      "ok": true,
+      "expected_category": "dataHash",
+      "category_hit": true,
+      "file_hit": true,
+      "mismatches": [
+        {
+          "file": "data/btc_eth_daily.csv",
+          "reason": "hash_mismatch",
+          "expected": "0x9824fd5964cc932615b66b6cc923b3ecaca2b5c3c417c5fdb170f48fedd87bd1",
+          "actual": "0x10d9d8db63f9535531ba6e823a29a852bf19a1439d3367f6f12373ab16073b0a"
+        }
+      ]
+    },
+    {
+      "name": "missing_metrics_json",
+      "ok": true,
+      "detail": "Missing experiment files:\n/workspace/scratch/318a6367e2d9/Trade1_LongSample_Full/legacy/python/experiments/experiment_001/metrics.json"
+    }
+  ]
+}

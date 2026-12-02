@@ -1,0 +1,20 @@
+{
+  "absolute_tolerance": 1e-10,
+  "studies": {
+    "before_original": {
+      "equity_max_absolute_error": 0.0,
+      "metrics_match": true,
+      "window_results_match": true
+    },
+    "long_history": {
+      "equity_max_absolute_error": 0.0,
+      "metrics_match": true,
+      "window_results_match": true
+    },
+    "multi_strategy": {
+      "equity_max_absolute_error": 0.0,
+      "metrics_match": true,
+      "window_results_match": null
+    }
+  }
+}

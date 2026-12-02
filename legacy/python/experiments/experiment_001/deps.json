@@ -1,0 +1,10 @@
+{
+  "python_packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "web3": "8.0.0",
+    "matplotlib": "3.10.8",
+    "streamlit": null
+  },
+  "requirements_file": "python/requirements.txt"
+}

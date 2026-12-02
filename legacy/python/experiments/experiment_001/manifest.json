@@ -1,0 +1,33 @@
+{
+  "experimentId": "experiment_001",
+  "algorithm": "sha256",
+  "files": {
+    "data/btc_eth_daily.csv": "0x9824fd5964cc932615b66b6cc923b3ecaca2b5c3c417c5fdb170f48fedd87bd1",
+    "params.json": "0x1ad6ea1a6318a322c0bd4fb913e986751b3ef713a3fb4c292abc63b43ebdef8c",
+    "trades.csv": "0xc164b5291dfd806dbdbbfe898c0b936a330027eebc1b28f28bf6d99e5e300ef2",
+    "metrics.json": "0x5837af0f06c32cf01ce2d5fc71f9e8bccace13059fb65e017d50e848806fd4a0",
+    "equity_curve.csv": "0x19f24b98721251dc0faccca409abc9d6a24eef0a1e05d43a3104b3c5a4ee91fc",
+    "deps.json": "0x29c30918f2e53f38f364e58b4e66d40871bd3fb96c6652885ff2ff08a1326603",
+    "code/backtest.py": "0x812f2d745694da61970ec49e76e7e2212b59abe0d6b36164bda15da6704cd154",
+    "code/package_experiment.py": "0xadc766b0e3207b6bff2d335f262884b99489ebd01adba2569f46f2dbcb9efe1a",
+    "code/anchor.py": "0x5309e9bfedbf1f277d58e11611ef7e50795fe1bfb8a1758eb6820ddb40ecc9c4",
+    "code/verify.py": "0x102259f64f23c5f00d5db8bed62d8734248997a400ed9f577bd440399affc845",
+    "code/verify_cases.py": "0x58f6dd25309c72db3f71abc60df92c9eba3bf26c11b17aed84899d4be101e9fd",
+    "code/fetch_prices.py": "0x3d6fbb2ac8bd1aad1dea563bbef2c32ba04550b68fb1d0947b0236e138546653",
+    "code/plot_results.py": "0xe4ebbe0c55fac0f735c363fb6a5356047df8e02be1ee4a8987318888b3fb989e",
+    "code/dashboard.py": "0xd8b5170846b9e572bd2825e644d0b392a999184b99126f81d0faac00095df52d",
+    "code/sepolia_anchor.py": "0x9db25b1e3417573ed19b703682a7c397d771862de0af434c8793e57ce0968e0b",
+    "code/run_prototype.py": "0x4ca817bbda0d5c83f40889550d0976c77b087d95656e233069cb4a70785a14ce",
+    "code/reproduce.py": "0xf4a62beba0728387ed5a70e6b46be476062df9104026f106f55b79f9f5b74ccb",
+    "code/app_streamlit.py": "0x4b6f50ced12bb210fa4e0b8ffaca6c8efb3e6c48d3795677ec2c9c16fcc5f1b6"
+  },
+  "run": {
+    "command": "python run_prototype.py",
+    "data_source": {
+      "source": "Yahoo Finance BTC-USD and ETH-USD UTC daily close",
+      "start": "2018-01-01",
+      "end": "2026-11-16",
+      "n_rows": 3242
+    }
+  }
+}

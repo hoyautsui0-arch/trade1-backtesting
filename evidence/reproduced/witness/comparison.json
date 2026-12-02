@@ -1,0 +1,80 @@
+{
+  "altered_witness_time": {
+    "error": "ValueError: Invalid signature: timestamp.sig",
+    "ok": false
+  },
+  "bundle": "v2/long_history_public",
+  "clean": {
+    "chain": {
+      "chain_id": 31337,
+      "experimentId": "yahoo-long-history",
+      "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+      "ok": true,
+      "registered_at_unix": 1794700814,
+      "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "scope": "code-withheld",
+      "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    },
+    "witness": {
+      "format": "trade1.local-time-witness.v1",
+      "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+      "observed_at_utc": "2026-12-02T03:47:31.497697+00:00",
+      "ok": true,
+      "scope": "code-withheld",
+      "signature_hash": "0x22846aebb154673e2209df9b8be3592645bff50d7dd437fe032961c6ecd7e713"
+    }
+  },
+  "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+  "rehashed_tampered_metrics": {
+    "chain": {
+      "error": "ValueError: Registry hash mismatch: resultsHash",
+      "ok": false
+    },
+    "witness": {
+      "error": "ValueError: Invalid signature: manifest.sig",
+      "ok": false
+    }
+  },
+  "timing": {
+    "chain_registration_gas": 184185,
+    "description": "11 local verifications per method, wall-clock seconds",
+    "median_seconds": {
+      "chain": 0.010115825999946537,
+      "witness": 0.012545508000130212
+    },
+    "receipt_bytes": 426,
+    "seconds": {
+      "chain": [
+        0.010548847999871214,
+        0.00936310199995205,
+        0.008488494000175706,
+        0.010098540999933903,
+        0.010815961999924184,
+        0.010765615999844158,
+        0.010206402999756392,
+        0.01061596899990036,
+        0.010115825999946537,
+        0.009254748000330437,
+        0.009307147000072291
+      ],
+      "witness": [
+        0.012520922000021528,
+        0.012545508000130212,
+        0.0124057369998809,
+        0.015413861000070028,
+        0.013352895000025455,
+        0.013559435999923153,
+        0.012599189999946248,
+        0.012461311999686586,
+        0.012254639999810024,
+        0.012000978000287432,
+        0.012786180999682983
+      ]
+    },
+    "signature_stamp_seconds": 0.01319753200004925
+  },
+  "trust": {
+    "chain": "Known registry address and correct RPC state. The local operator controls the test clock.",
+    "witness": "Authentic publisher and witness keys, honest witness clock and uncompromised keys."
+  }
+}

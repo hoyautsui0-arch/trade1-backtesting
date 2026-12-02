@@ -1,0 +1,7 @@
+{
+  "metric_files_byte_identical": true,
+  "equity_max_absolute_difference": 3.552713678800501e-14,
+  "equity_atol": 1e-10,
+  "equity_dates": 3242,
+  "matched": true
+}

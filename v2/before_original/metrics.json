@@ -1,0 +1,92 @@
+[
+  {
+    "avg_turnover": 0.07512460261687591,
+    "excess_return": 8.86540502358833,
+    "max_drawdown": -0.6154868164522416,
+    "scenario": "zero",
+    "strategy": "fixed_ma",
+    "total_return": 16.92554176905744,
+    "windows": 68,
+    "winning_windows": 36
+  },
+  {
+    "avg_turnover": 0.06944324725344792,
+    "excess_return": 9.426095654183197,
+    "max_drawdown": -0.7028700542472164,
+    "scenario": "zero",
+    "strategy": "rolling_ma",
+    "total_return": 17.486232399652305,
+    "windows": 68,
+    "winning_windows": 37
+  },
+  {
+    "avg_turnover": 0.0003676470588235294,
+    "excess_return": 0.0,
+    "max_drawdown": -0.7905001434463355,
+    "scenario": "zero",
+    "strategy": "buy_and_hold",
+    "total_return": 8.060136745469109,
+    "windows": 68,
+    "winning_windows": 0
+  },
+  {
+    "avg_turnover": 0.07507173868041861,
+    "excess_return": 4.146817614038655,
+    "max_drawdown": -0.6398496826605551,
+    "scenario": "base",
+    "strategy": "fixed_ma",
+    "total_return": 12.193384509165064,
+    "windows": 68,
+    "winning_windows": 35
+  },
+  {
+    "avg_turnover": 0.06939373398216545,
+    "excess_return": 4.87861037084148,
+    "max_drawdown": -0.7173374081243054,
+    "scenario": "base",
+    "strategy": "rolling_ma",
+    "total_return": 12.92517726596789,
+    "windows": 68,
+    "winning_windows": 34
+  },
+  {
+    "avg_turnover": 0.00036709641420222555,
+    "excess_return": 0.0,
+    "max_drawdown": -0.7905001434463345,
+    "scenario": "base",
+    "strategy": "buy_and_hold",
+    "total_return": 8.046566895126409,
+    "windows": 68,
+    "winning_windows": 0
+  },
+  {
+    "avg_turnover": 0.07494900317288926,
+    "excess_return": -2.5623763114031872,
+    "max_drawdown": -0.7135659700883321,
+    "scenario": "stress",
+    "strategy": "fixed_ma",
+    "total_return": 5.45268512687456,
+    "windows": 68,
+    "winning_windows": 29
+  },
+  {
+    "avg_turnover": 0.06927877779676676,
+    "excess_return": -1.825711895116334,
+    "max_drawdown": -0.7525055868435728,
+    "scenario": "stress",
+    "strategy": "rolling_ma",
+    "total_return": 6.189349543161414,
+    "windows": 68,
+    "winning_windows": 30
+  },
+  {
+    "avg_turnover": 0.0003658179689786375,
+    "excess_return": 0.0,
+    "max_drawdown": -0.7905001434463379,
+    "scenario": "stress",
+    "strategy": "buy_and_hold",
+    "total_return": 8.015061438277748,
+    "windows": 68,
+    "winning_windows": 0
+  }
+]

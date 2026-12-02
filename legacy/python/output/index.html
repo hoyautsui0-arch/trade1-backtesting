@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>Trade 1 experiment dashboard</title>
+  <style>
+    body { font-family: "Segoe UI", sans-serif; margin: 32px; color: #1a1a1a; background: #f6f7f9; }
+    main { max-width: 1100px; margin: 0 auto; background: #fff; padding: 28px 32px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+    h1 { margin-top: 0; }
+    img { width: 100%; border: 1px solid #e5e7eb; border-radius: 8px; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { border-bottom: 1px solid #eee; padding: 8px 6px; text-align: left; vertical-align: top; }
+    th { width: 160px; color: #555; }
+    code { word-break: break-all; }
+    .muted { color: #666; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Trade 1 · 回测锚定看板</h1>
+  <p class="muted">链下计算，链上只存哈希。用于展示策略结果、可复现性和篡改检测。</p>
+  <p>
+    <span style="background:#1b7f4e;color:#fff;padding:4px 10px;border-radius:999px;font-size:13px;margin-right:8px">实验包与链上一致</span>
+    <span style="background:#1b7f4e;color:#fff;padding:4px 10px;border-radius:999px;font-size:13px;margin-right:8px">日志篡改可检出</span>
+    <span style="background:#1b7f4e;color:#fff;padding:4px 10px;border-radius:999px;font-size:13px;margin-right:8px">冻结数据可复现重跑</span>
+    <span style="background:#1b7f4e;color:#fff;padding:4px 10px;border-radius:999px;font-size:13px;margin-right:8px">篡改矩阵通过</span>
+  </p>
+  <h2>数据窗口</h2>
+  <p>来源 <strong>Yahoo Finance BTC-USD and ETH-USD UTC daily close</strong>，
+     2018-01-01 → 2026-11-16，
+     3242 日。</p>
+  <h2>策略净值 / 回撤</h2>
+  <p><img src="equity.png" alt="equity and drawdown" /></p>
+  <h2>绩效表</h2>
+  <p><img src="performance_table.png" alt="performance table" /></p>
+  <h2>链上锚定</h2>
+  <table>
+    <tr><th>Experiment</th><td><code>experiment_001</code></td></tr>
+    <tr><th>Registry</th><td><code>0x5FbDB2315678afecb367f032d93F642f64180aa3</code></td></tr>
+    <tr><th>Tx</th><td><code>0x0e404ddc96e58a7df5f26b2832f5f9dea551bc4306cdaf252609cb133709b13a</code></td></tr>
+    <tr><th>Sepolia</th><td><code>skipped_no_credentials</code></td></tr>
+    <tr><th>Tamper detail</th><td><code>[&#x27;logsHash&#x27;]</code></td></tr>
+    <tr><th>experimentId</th><td><code>experiment_001</code></td></tr><tr><th>dataHash</th><td><code>0x9824fd5964cc932615b66b6cc923b3ecaca2b5c3c417c5fdb170f48fedd87bd1</code></td></tr><tr><th>codeHash</th><td><code>0x6b1ec8e6b894704abfe54fdbfadeb22155577311f1cde5de5b3d8e7b2633b386</code></td></tr><tr><th>paramsHash</th><td><code>0x1ad6ea1a6318a322c0bd4fb913e986751b3ef713a3fb4c292abc63b43ebdef8c</code></td></tr><tr><th>logsHash</th><td><code>0xc164b5291dfd806dbdbbfe898c0b936a330027eebc1b28f28bf6d99e5e300ef2</code></td></tr><tr><th>resultsHash</th><td><code>0x5837af0f06c32cf01ce2d5fc71f9e8bccace13059fb65e017d50e848806fd4a0</code></td></tr><tr><th>manifestHash</th><td><code>0x7369b44f06feadba246fe3a612dfad1db248e0db92bf3c7a9cd63f458d93514b</code></td></tr>
+  </table>
+  <p class="muted">标准实验包目录：python/experiments/experiment_001/ （含 data、code、params.json、trades.csv、metrics.json、equity_curve.csv、manifest.json）</p>
+</main>
+</body>
+</html>

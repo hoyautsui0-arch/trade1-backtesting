@@ -1,0 +1,612 @@
+{
+  "code": {
+    "code/backtest.py": "0x863ad01a60a7bf47c8fd904a9588f67500246f8dc02ebaedbeb4ca2b4e871200",
+    "code/market_data.py": "0x875d3b3cd1a464bcb469da471ada2630500465e67edb82e996ffba7bd8a4e0a8",
+    "code/walkforward.py": "0x72be6a2798f4e1e15d442c14458ea34fd5f7fd342b807dcdefda50781084897b"
+  },
+  "format": "trade1.preregistration.v1",
+  "protocol_id": "plan-clean",
+  "required_metrics": [
+    "total_return",
+    "max_drawdown",
+    "avg_turnover",
+    "excess_return"
+  ],
+  "result_id": "result-clean",
+  "rules": {
+    "benchmark": "enter 50/50 BTC/ETH once; hold units through all test windows",
+    "calendar": "observed closes; missing dates are not imputed",
+    "candidate_ma_pairs": [
+      [
+        5,
+        20
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        15,
+        45
+      ],
+      [
+        20,
+        60
+      ]
+    ],
+    "capital": "training starts in cash per candidate; test starts in cash once and carries holdings",
+    "costs_bps": {
+      "base": {
+        "commission": 10,
+        "slippage": 5
+      },
+      "stress": {
+        "commission": 25,
+        "slippage": 25
+      },
+      "zero": {
+        "commission": 0,
+        "slippage": 0
+      }
+    },
+    "equity_scenario": "base",
+    "experiment_type": "historical_walk_forward",
+    "fixed_ma_pair": [
+      10,
+      30
+    ],
+    "selection": "highest net training return at base costs; ties choose smallest pair",
+    "signal_and_fill": "signal at previous observed close; fill at current observed close",
+    "test_observations": 40,
+    "train_observations": 120,
+    "warmup": "trailing history before each window may warm up signals"
+  },
+  "schedule": [
+    {
+      "fold": 1,
+      "test_end": "2018-06-09",
+      "test_start": "2018-05-01",
+      "train_end": "2018-04-30",
+      "train_start": "2018-01-01"
+    },
+    {
+      "fold": 2,
+      "test_end": "2018-07-19",
+      "test_start": "2018-06-10",
+      "train_end": "2018-06-09",
+      "train_start": "2018-02-10"
+    },
+    {
+      "fold": 3,
+      "test_end": "2018-08-28",
+      "test_start": "2018-07-20",
+      "train_end": "2018-07-19",
+      "train_start": "2018-03-22"
+    },
+    {
+      "fold": 4,
+      "test_end": "2018-10-07",
+      "test_start": "2018-08-29",
+      "train_end": "2018-08-28",
+      "train_start": "2018-05-01"
+    },
+    {
+      "fold": 5,
+      "test_end": "2018-11-16",
+      "test_start": "2018-10-08",
+      "train_end": "2018-10-07",
+      "train_start": "2018-06-10"
+    },
+    {
+      "fold": 6,
+      "test_end": "2018-12-26",
+      "test_start": "2018-11-17",
+      "train_end": "2018-11-16",
+      "train_start": "2018-07-20"
+    },
+    {
+      "fold": 7,
+      "test_end": "2019-02-04",
+      "test_start": "2018-12-27",
+      "train_end": "2018-12-26",
+      "train_start": "2018-08-29"
+    },
+    {
+      "fold": 8,
+      "test_end": "2019-03-16",
+      "test_start": "2019-02-05",
+      "train_end": "2019-02-04",
+      "train_start": "2018-10-08"
+    },
+    {
+      "fold": 9,
+      "test_end": "2019-04-25",
+      "test_start": "2019-03-17",
+      "train_end": "2019-03-16",
+      "train_start": "2018-11-17"
+    },
+    {
+      "fold": 10,
+      "test_end": "2019-06-04",
+      "test_start": "2019-04-26",
+      "train_end": "2019-04-25",
+      "train_start": "2018-12-27"
+    },
+    {
+      "fold": 11,
+      "test_end": "2019-07-14",
+      "test_start": "2019-06-05",
+      "train_end": "2019-06-04",
+      "train_start": "2019-02-05"
+    },
+    {
+      "fold": 12,
+      "test_end": "2019-08-23",
+      "test_start": "2019-07-15",
+      "train_end": "2019-07-14",
+      "train_start": "2019-03-17"
+    },
+    {
+      "fold": 13,
+      "test_end": "2019-10-02",
+      "test_start": "2019-08-24",
+      "train_end": "2019-08-23",
+      "train_start": "2019-04-26"
+    },
+    {
+      "fold": 14,
+      "test_end": "2019-11-11",
+      "test_start": "2019-10-03",
+      "train_end": "2019-10-02",
+      "train_start": "2019-06-05"
+    },
+    {
+      "fold": 15,
+      "test_end": "2019-12-21",
+      "test_start": "2019-11-12",
+      "train_end": "2019-11-11",
+      "train_start": "2019-07-15"
+    },
+    {
+      "fold": 16,
+      "test_end": "2020-01-30",
+      "test_start": "2019-12-22",
+      "train_end": "2019-12-21",
+      "train_start": "2019-08-24"
+    },
+    {
+      "fold": 17,
+      "test_end": "2020-03-10",
+      "test_start": "2020-01-31",
+      "train_end": "2020-01-30",
+      "train_start": "2019-10-03"
+    },
+    {
+      "fold": 18,
+      "test_end": "2020-04-19",
+      "test_start": "2020-03-11",
+      "train_end": "2020-03-10",
+      "train_start": "2019-11-12"
+    },
+    {
+      "fold": 19,
+      "test_end": "2020-05-29",
+      "test_start": "2020-04-20",
+      "train_end": "2020-04-19",
+      "train_start": "2019-12-22"
+    },
+    {
+      "fold": 20,
+      "test_end": "2020-07-08",
+      "test_start": "2020-05-30",
+      "train_end": "2020-05-29",
+      "train_start": "2020-01-31"
+    },
+    {
+      "fold": 21,
+      "test_end": "2020-08-17",
+      "test_start": "2020-07-09",
+      "train_end": "2020-07-08",
+      "train_start": "2020-03-11"
+    },
+    {
+      "fold": 22,
+      "test_end": "2020-09-26",
+      "test_start": "2020-08-18",
+      "train_end": "2020-08-17",
+      "train_start": "2020-04-20"
+    },
+    {
+      "fold": 23,
+      "test_end": "2020-11-05",
+      "test_start": "2020-09-27",
+      "train_end": "2020-09-26",
+      "train_start": "2020-05-30"
+    },
+    {
+      "fold": 24,
+      "test_end": "2020-12-15",
+      "test_start": "2020-11-06",
+      "train_end": "2020-11-05",
+      "train_start": "2020-07-09"
+    },
+    {
+      "fold": 25,
+      "test_end": "2021-01-24",
+      "test_start": "2020-12-16",
+      "train_end": "2020-12-15",
+      "train_start": "2020-08-18"
+    },
+    {
+      "fold": 26,
+      "test_end": "2021-03-05",
+      "test_start": "2021-01-25",
+      "train_end": "2021-01-24",
+      "train_start": "2020-09-27"
+    },
+    {
+      "fold": 27,
+      "test_end": "2021-04-14",
+      "test_start": "2021-03-06",
+      "train_end": "2021-03-05",
+      "train_start": "2020-11-06"
+    },
+    {
+      "fold": 28,
+      "test_end": "2021-05-24",
+      "test_start": "2021-04-15",
+      "train_end": "2021-04-14",
+      "train_start": "2020-12-16"
+    },
+    {
+      "fold": 29,
+      "test_end": "2021-07-03",
+      "test_start": "2021-05-25",
+      "train_end": "2021-05-24",
+      "train_start": "2021-01-25"
+    },
+    {
+      "fold": 30,
+      "test_end": "2021-08-12",
+      "test_start": "2021-07-04",
+      "train_end": "2021-07-03",
+      "train_start": "2021-03-06"
+    },
+    {
+      "fold": 31,
+      "test_end": "2021-09-21",
+      "test_start": "2021-08-13",
+      "train_end": "2021-08-12",
+      "train_start": "2021-04-15"
+    },
+    {
+      "fold": 32,
+      "test_end": "2021-10-31",
+      "test_start": "2021-09-22",
+      "train_end": "2021-09-21",
+      "train_start": "2021-05-25"
+    },
+    {
+      "fold": 33,
+      "test_end": "2021-12-10",
+      "test_start": "2021-11-01",
+      "train_end": "2021-10-31",
+      "train_start": "2021-07-04"
+    },
+    {
+      "fold": 34,
+      "test_end": "2022-01-19",
+      "test_start": "2021-12-11",
+      "train_end": "2021-12-10",
+      "train_start": "2021-08-13"
+    },
+    {
+      "fold": 35,
+      "test_end": "2022-02-28",
+      "test_start": "2022-01-20",
+      "train_end": "2022-01-19",
+      "train_start": "2021-09-22"
+    },
+    {
+      "fold": 36,
+      "test_end": "2022-04-09",
+      "test_start": "2022-03-01",
+      "train_end": "2022-02-28",
+      "train_start": "2021-11-01"
+    },
+    {
+      "fold": 37,
+      "test_end": "2022-05-19",
+      "test_start": "2022-04-10",
+      "train_end": "2022-04-09",
+      "train_start": "2021-12-11"
+    },
+    {
+      "fold": 38,
+      "test_end": "2022-06-28",
+      "test_start": "2022-05-20",
+      "train_end": "2022-05-19",
+      "train_start": "2022-01-20"
+    },
+    {
+      "fold": 39,
+      "test_end": "2022-08-07",
+      "test_start": "2022-06-29",
+      "train_end": "2022-06-28",
+      "train_start": "2022-03-01"
+    },
+    {
+      "fold": 40,
+      "test_end": "2022-09-16",
+      "test_start": "2022-08-08",
+      "train_end": "2022-08-07",
+      "train_start": "2022-04-10"
+    },
+    {
+      "fold": 41,
+      "test_end": "2022-10-26",
+      "test_start": "2022-09-17",
+      "train_end": "2022-09-16",
+      "train_start": "2022-05-20"
+    },
+    {
+      "fold": 42,
+      "test_end": "2022-12-05",
+      "test_start": "2022-10-27",
+      "train_end": "2022-10-26",
+      "train_start": "2022-06-29"
+    },
+    {
+      "fold": 43,
+      "test_end": "2023-01-14",
+      "test_start": "2022-12-06",
+      "train_end": "2022-12-05",
+      "train_start": "2022-08-08"
+    },
+    {
+      "fold": 44,
+      "test_end": "2023-02-23",
+      "test_start": "2023-01-15",
+      "train_end": "2023-01-14",
+      "train_start": "2022-09-17"
+    },
+    {
+      "fold": 45,
+      "test_end": "2023-04-04",
+      "test_start": "2023-02-24",
+      "train_end": "2023-02-23",
+      "train_start": "2022-10-27"
+    },
+    {
+      "fold": 46,
+      "test_end": "2023-05-14",
+      "test_start": "2023-04-05",
+      "train_end": "2023-04-04",
+      "train_start": "2022-12-06"
+    },
+    {
+      "fold": 47,
+      "test_end": "2023-06-23",
+      "test_start": "2023-05-15",
+      "train_end": "2023-05-14",
+      "train_start": "2023-01-15"
+    },
+    {
+      "fold": 48,
+      "test_end": "2023-08-02",
+      "test_start": "2023-06-24",
+      "train_end": "2023-06-23",
+      "train_start": "2023-02-24"
+    },
+    {
+      "fold": 49,
+      "test_end": "2023-09-11",
+      "test_start": "2023-08-03",
+      "train_end": "2023-08-02",
+      "train_start": "2023-04-05"
+    },
+    {
+      "fold": 50,
+      "test_end": "2023-10-21",
+      "test_start": "2023-09-12",
+      "train_end": "2023-09-11",
+      "train_start": "2023-05-15"
+    },
+    {
+      "fold": 51,
+      "test_end": "2023-11-30",
+      "test_start": "2023-10-22",
+      "train_end": "2023-10-21",
+      "train_start": "2023-06-24"
+    },
+    {
+      "fold": 52,
+      "test_end": "2024-01-09",
+      "test_start": "2023-12-01",
+      "train_end": "2023-11-30",
+      "train_start": "2023-08-03"
+    },
+    {
+      "fold": 53,
+      "test_end": "2024-02-18",
+      "test_start": "2024-01-10",
+      "train_end": "2024-01-09",
+      "train_start": "2023-09-12"
+    },
+    {
+      "fold": 54,
+      "test_end": "2024-03-29",
+      "test_start": "2024-02-19",
+      "train_end": "2024-02-18",
+      "train_start": "2023-10-22"
+    },
+    {
+      "fold": 55,
+      "test_end": "2024-05-08",
+      "test_start": "2024-03-30",
+      "train_end": "2024-03-29",
+      "train_start": "2023-12-01"
+    },
+    {
+      "fold": 56,
+      "test_end": "2024-06-17",
+      "test_start": "2024-05-09",
+      "train_end": "2024-05-08",
+      "train_start": "2024-01-10"
+    },
+    {
+      "fold": 57,
+      "test_end": "2024-07-27",
+      "test_start": "2024-06-18",
+      "train_end": "2024-06-17",
+      "train_start": "2024-02-19"
+    },
+    {
+      "fold": 58,
+      "test_end": "2024-09-05",
+      "test_start": "2024-07-28",
+      "train_end": "2024-07-27",
+      "train_start": "2024-03-30"
+    },
+    {
+      "fold": 59,
+      "test_end": "2024-10-15",
+      "test_start": "2024-09-06",
+      "train_end": "2024-09-05",
+      "train_start": "2024-05-09"
+    },
+    {
+      "fold": 60,
+      "test_end": "2024-11-24",
+      "test_start": "2024-10-16",
+      "train_end": "2024-10-15",
+      "train_start": "2024-06-18"
+    },
+    {
+      "fold": 61,
+      "test_end": "2025-01-03",
+      "test_start": "2024-11-25",
+      "train_end": "2024-11-24",
+      "train_start": "2024-07-28"
+    },
+    {
+      "fold": 62,
+      "test_end": "2025-02-12",
+      "test_start": "2025-01-04",
+      "train_end": "2025-01-03",
+      "train_start": "2024-09-06"
+    },
+    {
+      "fold": 63,
+      "test_end": "2025-03-24",
+      "test_start": "2025-02-13",
+      "train_end": "2025-02-12",
+      "train_start": "2024-10-16"
+    },
+    {
+      "fold": 64,
+      "test_end": "2025-05-03",
+      "test_start": "2025-03-25",
+      "train_end": "2025-03-24",
+      "train_start": "2024-11-25"
+    },
+    {
+      "fold": 65,
+      "test_end": "2025-06-12",
+      "test_start": "2025-05-04",
+      "train_end": "2025-05-03",
+      "train_start": "2025-01-04"
+    },
+    {
+      "fold": 66,
+      "test_end": "2025-07-22",
+      "test_start": "2025-06-13",
+      "train_end": "2025-06-12",
+      "train_start": "2025-02-13"
+    },
+    {
+      "fold": 67,
+      "test_end": "2025-08-31",
+      "test_start": "2025-07-23",
+      "train_end": "2025-07-22",
+      "train_start": "2025-03-25"
+    },
+    {
+      "fold": 68,
+      "test_end": "2025-10-10",
+      "test_start": "2025-09-01",
+      "train_end": "2025-08-31",
+      "train_start": "2025-05-04"
+    },
+    {
+      "fold": 69,
+      "test_end": "2025-11-19",
+      "test_start": "2025-10-11",
+      "train_end": "2025-10-10",
+      "train_start": "2025-06-13"
+    },
+    {
+      "fold": 70,
+      "test_end": "2025-12-29",
+      "test_start": "2025-11-20",
+      "train_end": "2025-11-19",
+      "train_start": "2025-07-23"
+    },
+    {
+      "fold": 71,
+      "test_end": "2026-02-07",
+      "test_start": "2025-12-30",
+      "train_end": "2025-12-29",
+      "train_start": "2025-09-01"
+    },
+    {
+      "fold": 72,
+      "test_end": "2026-03-19",
+      "test_start": "2026-02-08",
+      "train_end": "2026-02-07",
+      "train_start": "2025-10-11"
+    },
+    {
+      "fold": 73,
+      "test_end": "2026-04-28",
+      "test_start": "2026-03-20",
+      "train_end": "2026-03-19",
+      "train_start": "2025-11-20"
+    },
+    {
+      "fold": 74,
+      "test_end": "2026-06-07",
+      "test_start": "2026-04-29",
+      "train_end": "2026-04-28",
+      "train_start": "2025-12-30"
+    },
+    {
+      "fold": 75,
+      "test_end": "2026-07-17",
+      "test_start": "2026-06-08",
+      "train_end": "2026-06-07",
+      "train_start": "2026-02-08"
+    },
+    {
+      "fold": 76,
+      "test_end": "2026-08-26",
+      "test_start": "2026-07-18",
+      "train_end": "2026-07-17",
+      "train_start": "2026-03-20"
+    },
+    {
+      "fold": 77,
+      "test_end": "2026-10-05",
+      "test_start": "2026-08-27",
+      "train_end": "2026-08-26",
+      "train_start": "2026-04-29"
+    },
+    {
+      "fold": 78,
+      "test_end": "2026-11-14",
+      "test_start": "2026-10-06",
+      "train_end": "2026-10-05",
+      "train_start": "2026-06-08"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "btc_eth_allocation_when_long": "equal_among_active_assets_else_cash",
+  "data": {
+    "schema": "trade1.daily-close.v1",
+    "source": "Yahoo Finance BTC-USD / ETH-USD UTC daily closes, 2018-01-01 to 2026-11-16"
+  },
+  "data_end": "2026-11-16",
+  "data_start": "2018-01-01",
+  "equal_mix_rule": "three_subaccounts_equal_capital_average_equity",
+  "fast_ma": 10,
+  "fee_rate": 0.001,
+  "fill_price": "same_day_close",
+  "initial_equity_per_strategy": 1.0,
+  "meanrev_ma": 20,
+  "momentum_window": 20,
+  "n_days": 3242,
+  "rebalance": "daily_target_with_turnover_fee",
+  "signal_timing": "same_day_close",
+  "slow_ma": 30,
+  "subaccount_capital": 1.0
+}

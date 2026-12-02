@@ -1,0 +1,651 @@
+{
+  "cases": [
+    {
+      "bundle": "multi_strategy",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "full",
+      "observed": "full",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpc6z2l85s/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpxk0mu7z9/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy_public",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing some committed source files",
+      "check": "verification against local registry",
+      "expected": "reject:Supply all committed source files",
+      "observed": "Supply all committed source files or omit the entire code directory",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing all committed source files during public verification",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "missing all committed source files during registration validation",
+      "check": "pre-registration file validation",
+      "expected": "reject:File missing or hash mismatch: code/",
+      "observed": "File missing or hash mismatch: code/anchor.py",
+      "passed": true
+    },
+    {
+      "bundle": "multi_strategy",
+      "case": "modified committed source file",
+      "check": "verification against local registry",
+      "expected": "reject:File missing or hash mismatch: code/backtest.py",
+      "observed": "File missing or hash mismatch: code/backtest.py",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "full",
+      "observed": "full",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpceald18j/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing walk_forward_windows.json",
+      "check": "verification against local registry",
+      "expected": "reject:walk_forward_windows.json",
+      "observed": "File missing or hash mismatch: walk_forward_windows.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpylxfg_ip/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "long_history_public",
+      "case": "missing walk_forward_windows.json",
+      "check": "verification against local registry",
+      "expected": "reject:walk_forward_windows.json",
+      "observed": "File missing or hash mismatch: walk_forward_windows.json",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing some committed source files",
+      "check": "verification against local registry",
+      "expected": "reject:Supply all committed source files",
+      "observed": "Supply all committed source files or omit the entire code directory",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing all committed source files during public verification",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "missing all committed source files during registration validation",
+      "check": "pre-registration file validation",
+      "expected": "reject:File missing or hash mismatch: code/",
+      "observed": "File missing or hash mismatch: code/anchor.py",
+      "passed": true
+    },
+    {
+      "bundle": "long_history",
+      "case": "modified committed source file",
+      "check": "verification against local registry",
+      "expected": "reject:File missing or hash mismatch: code/backtest.py",
+      "observed": "File missing or hash mismatch: code/backtest.py",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "full",
+      "observed": "full",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpw7vgisua/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing walk_forward_windows.json",
+      "check": "verification against local registry",
+      "expected": "reject:walk_forward_windows.json",
+      "observed": "File missing or hash mismatch: walk_forward_windows.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmpo1jiwf__/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "before_original_public",
+      "case": "missing walk_forward_windows.json",
+      "check": "verification against local registry",
+      "expected": "reject:walk_forward_windows.json",
+      "observed": "File missing or hash mismatch: walk_forward_windows.json",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing some committed source files",
+      "check": "verification against local registry",
+      "expected": "reject:Supply all committed source files",
+      "observed": "Supply all committed source files or omit the entire code directory",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing all committed source files during public verification",
+      "check": "verification against local registry",
+      "expected": "code-withheld",
+      "observed": "code-withheld",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "missing all committed source files during registration validation",
+      "check": "pre-registration file validation",
+      "expected": "reject:File missing or hash mismatch: code/",
+      "observed": "File missing or hash mismatch: code/anchor.py",
+      "passed": true
+    },
+    {
+      "bundle": "before_original",
+      "case": "modified committed source file",
+      "check": "verification against local registry",
+      "expected": "reject:File missing or hash mismatch: code/backtest.py",
+      "observed": "File missing or hash mismatch: code/backtest.py",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "clean",
+      "check": "verification against local registry",
+      "expected": "no-code",
+      "observed": "no-code",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing data/market.csv",
+      "check": "verification against local registry",
+      "expected": "reject:data/market.csv",
+      "observed": "File missing or hash mismatch: data/market.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing deps.json",
+      "check": "verification against local registry",
+      "expected": "reject:deps.json",
+      "observed": "File missing or hash mismatch: deps.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing equity_curve.csv",
+      "check": "verification against local registry",
+      "expected": "reject:equity_curve.csv",
+      "observed": "File missing or hash mismatch: equity_curve.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing manifest.json",
+      "check": "verification against local registry",
+      "expected": "reject:manifest.json",
+      "observed": "[Errno 2] No such file or directory: '/tmp/tmp0fx1v557/bundle/manifest.json'",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing metrics.json",
+      "check": "verification against local registry",
+      "expected": "reject:metrics.json",
+      "observed": "File missing or hash mismatch: metrics.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing params.json",
+      "check": "verification against local registry",
+      "expected": "reject:params.json",
+      "observed": "File missing or hash mismatch: params.json",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "missing trades.csv",
+      "check": "verification against local registry",
+      "expected": "reject:trades.csv",
+      "observed": "File missing or hash mismatch: trades.csv",
+      "passed": true
+    },
+    {
+      "bundle": "multi_no_code",
+      "case": "changed metrics with matching local manifest",
+      "check": "verification against local registry",
+      "expected": "reject:Registry hash mismatch: resultsHash",
+      "observed": "Registry hash mismatch: resultsHash",
+      "passed": true
+    }
+  ],
+  "chain_id": 31337,
+  "registrations": {
+    "before_original": {
+      "block_number": 15,
+      "chain_id": 31337,
+      "experimentId": "yahoo-before-original",
+      "gas_used": 184233,
+      "manifest_hash": "0xac2c6f5a1b4bf11f65eace51ac9ac19dc1a190c50c65331cb8c0be19eebef62d",
+      "ok": true,
+      "registered_at_unix": 1794700815,
+      "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "scope": "full",
+      "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "transaction_hash": "0x9697c19b1c4eff4f9e163bc4f5c629dd02499e14afd5742a64a014798f04f539"
+    },
+    "long_history": {
+      "block_number": 14,
+      "chain_id": 31337,
+      "experimentId": "yahoo-long-history",
+      "gas_used": 184185,
+      "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+      "ok": true,
+      "registered_at_unix": 1794700814,
+      "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "scope": "full",
+      "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "transaction_hash": "0x11c21b731bc53c38001f77eac72c96601ca3e595324cffb149bc12d011922fa3"
+    },
+    "multi_no_code": {
+      "block_number": 16,
+      "chain_id": 31337,
+      "experimentId": "yahoo-multi-no-code",
+      "gas_used": 163913,
+      "manifest_hash": "0x65f682421f945b9b0b24b903c1e4c0fa291441ec1d06138beb8eb7eee8968be4",
+      "ok": true,
+      "registered_at_unix": 1794700816,
+      "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "scope": "no-code",
+      "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "transaction_hash": "0x79c8579b6e86134fd428d221f6e21b5999fed19689b94e0a6fa181751c70d324"
+    },
+    "multi_strategy": {
+      "block_number": 13,
+      "chain_id": 31337,
+      "experimentId": "yahoo-multi-full",
+      "gas_used": 184161,
+      "manifest_hash": "0x1886ceb7983c2b7c09eba7ffffa71d4fa4cb23b710dd2ac7c80a2a32e7fd6d6e",
+      "ok": true,
+      "registered_at_unix": 1794700813,
+      "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "scope": "full",
+      "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "transaction_hash": "0xe1c0dee4c14a2fb5439ad0f27a20ebac2faa52c2cdfa7de67241f711cc4dad23"
+    }
+  },
+  "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "summary": {
+    "expected_acceptances": 10,
+    "expected_rejections": 63,
+    "failed": 0,
+    "passed": 73,
+    "total": 73
+  }
+}

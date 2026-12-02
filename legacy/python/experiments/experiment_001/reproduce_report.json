@@ -1,0 +1,14 @@
+{
+  "experimentId": "experiment_001",
+  "ok": true,
+  "metrics_match": true,
+  "equity_match": true,
+  "metric_columns": {
+    "total_return": true,
+    "ann_return": true,
+    "ann_vol": true,
+    "sharpe": true,
+    "max_drawdown": true
+  },
+  "n_days": 3242
+}

@@ -1,0 +1,121 @@
+{
+  "bundles": {
+    "before_original": {
+      "changed_data/market.csv_rejected": true,
+      "changed_equity_curve.csv_rejected": true,
+      "changed_file_with_rehashed_manifest_rejected": true,
+      "changed_params.json_rejected": true,
+      "changed_trades.csv_rejected": true,
+      "changed_walk_forward_windows.json_rejected": true,
+      "missing_metrics_rejected": true,
+      "public": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-before-original",
+        "manifest_hash": "0xac2c6f5a1b4bf11f65eace51ac9ac19dc1a190c50c65331cb8c0be19eebef62d",
+        "ok": true,
+        "registered_at_unix": 1796118416,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "code-withheld",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "receipt_status": 1,
+      "registered": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-before-original",
+        "manifest_hash": "0xac2c6f5a1b4bf11f65eace51ac9ac19dc1a190c50c65331cb8c0be19eebef62d",
+        "ok": true,
+        "registered_at_unix": 1796118416,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "tx": "0xd6e68c59d1050868c5d36ef251a8dd3de0885ecbcf42df474070151c381e49ee"
+    },
+    "long_history": {
+      "audit": {
+        "decay_signal": true,
+        "excess_return_change": -0.46394846621592356
+      },
+      "changed_data/market.csv_rejected": true,
+      "changed_equity_curve.csv_rejected": true,
+      "changed_file_with_rehashed_manifest_rejected": true,
+      "changed_params.json_rejected": true,
+      "changed_trades.csv_rejected": true,
+      "changed_walk_forward_windows.json_rejected": true,
+      "missing_metrics_rejected": true,
+      "public": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-long-history",
+        "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+        "ok": true,
+        "registered_at_unix": 1796118415,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "code-withheld",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "receipt_status": 1,
+      "registered": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-long-history",
+        "manifest_hash": "0xd825c416102abc5d2010cf8831e134893889203bca004088214cd719715f30b0",
+        "ok": true,
+        "registered_at_unix": 1796118415,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "tx": "0xd8532b3b0217ff3d78dd7702fc1500d752689020040a2ceed7cea252b7282a31"
+    },
+    "multi_no_code": {
+      "receipt_status": 1,
+      "registered": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-multi-no-code",
+        "manifest_hash": "0x65f682421f945b9b0b24b903c1e4c0fa291441ec1d06138beb8eb7eee8968be4",
+        "ok": true,
+        "registered_at_unix": 1796118417,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "no-code",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "tx": "0x545d645334d1aa3876ea4602e367deb2e2a1fb619dfb87afe7174533cc710195"
+    },
+    "multi_strategy": {
+      "audit": {
+        "decay_signal": true,
+        "excess_return_change": -0.45213733946932255
+      },
+      "changed_data/market.csv_rejected": true,
+      "changed_equity_curve.csv_rejected": true,
+      "changed_file_with_rehashed_manifest_rejected": true,
+      "changed_params.json_rejected": true,
+      "changed_trades.csv_rejected": true,
+      "missing_metrics_rejected": true,
+      "public": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-multi-full",
+        "manifest_hash": "0x1886ceb7983c2b7c09eba7ffffa71d4fa4cb23b710dd2ac7c80a2a32e7fd6d6e",
+        "ok": true,
+        "registered_at_unix": 1796118414,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "code-withheld",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "receipt_status": 1,
+      "registered": {
+        "chain_id": 31337,
+        "experimentId": "yahoo-multi-full",
+        "manifest_hash": "0x1886ceb7983c2b7c09eba7ffffa71d4fa4cb23b710dd2ac7c80a2a32e7fd6d6e",
+        "ok": true,
+        "registered_at_unix": 1796118414,
+        "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+        "scope": "full",
+        "submitter": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+      },
+      "tx": "0x3c033fb3bef3aec26b00a9d3747ad7dcdaecb55f141c04162c0ddacc49fae0fa"
+    }
+  },
+  "chain_id": 31337,
+  "local_chain": true,
+  "registry": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+}

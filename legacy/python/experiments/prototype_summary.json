@@ -1,0 +1,38 @@
+{
+  "experimentId": "experiment_001",
+  "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "registerTx": "0x0e404ddc96e58a7df5f26b2832f5f9dea551bc4306cdaf252609cb133709b13a",
+  "cleanMatch": true,
+  "tamperDetected": true,
+  "tamperDetail": [
+    "logsHash"
+  ],
+  "tamperMatrixOk": true,
+  "reproducible": true,
+  "reproduce": {
+    "experimentId": "experiment_001",
+    "ok": true,
+    "metrics_match": true,
+    "equity_match": true,
+    "metric_columns": {
+      "total_return": true,
+      "ann_return": true,
+      "ann_vol": true,
+      "sharpe": true,
+      "max_drawdown": true
+    },
+    "n_days": 3242
+  },
+  "data": {
+    "source": "Yahoo Finance BTC-USD and ETH-USD UTC daily close",
+    "start": "2018-01-01",
+    "end": "2026-11-16",
+    "n_rows": 3242,
+    "frozen": true
+  },
+  "sepolia": {
+    "status": "skipped_no_credentials"
+  },
+  "chart": "/workspace/scratch/318a6367e2d9/Trade1_LongSample_Full/legacy/python/output/equity.png",
+  "dashboard": "/workspace/scratch/318a6367e2d9/Trade1_LongSample_Full/legacy/python/output/index.html"
+}

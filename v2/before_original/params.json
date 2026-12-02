@@ -1,0 +1,53 @@
+{
+  "benchmark": "enter 50/50 BTC/ETH once; hold units through all test windows",
+  "calendar": "observed closes; missing dates are not imputed",
+  "candidate_ma_pairs": [
+    [
+      5,
+      20
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      15,
+      45
+    ],
+    [
+      20,
+      60
+    ]
+  ],
+  "capital": "training starts in cash per candidate; test starts in cash once and carries holdings",
+  "costs_bps": {
+    "base": {
+      "commission": 10,
+      "slippage": 5
+    },
+    "stress": {
+      "commission": 25,
+      "slippage": 25
+    },
+    "zero": {
+      "commission": 0,
+      "slippage": 0
+    }
+  },
+  "data": {
+    "schema": "trade1.daily-close.v1",
+    "source": "Yahoo Finance BTC-USD / ETH-USD UTC daily closes, 2018-01-01 to 2025-11-15"
+  },
+  "equity_scenario": "base",
+  "experiment_type": "historical_walk_forward",
+  "fixed_ma_pair": [
+    10,
+    30
+  ],
+  "selection": "highest net training return at base costs; ties choose smallest pair",
+  "signal_and_fill": "signal at previous observed close; fill at current observed close",
+  "test_observations": 40,
+  "train_observations": 120,
+  "unused_tail_observations": 36,
+  "warmup": "trailing history before each window may warm up signals"
+}

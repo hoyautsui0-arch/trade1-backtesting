@@ -1,0 +1,9 @@
+{
+  "experimentId": "experiment_001",
+  "dataHash": "0x9824fd5964cc932615b66b6cc923b3ecaca2b5c3c417c5fdb170f48fedd87bd1",
+  "codeHash": "0x6b1ec8e6b894704abfe54fdbfadeb22155577311f1cde5de5b3d8e7b2633b386",
+  "paramsHash": "0x1ad6ea1a6318a322c0bd4fb913e986751b3ef713a3fb4c292abc63b43ebdef8c",
+  "logsHash": "0xc164b5291dfd806dbdbbfe898c0b936a330027eebc1b28f28bf6d99e5e300ef2",
+  "resultsHash": "0x5837af0f06c32cf01ce2d5fc71f9e8bccace13059fb65e017d50e848806fd4a0",
+  "manifestHash": "0x7369b44f06feadba246fe3a612dfad1db248e0db92bf3c7a9cd63f458d93514b"
+}

@@ -1,0 +1,6 @@
+{
+  "source": "Yahoo Finance BTC-USD and ETH-USD UTC daily close",
+  "start": "2018-01-01",
+  "end": "2026-11-16",
+  "n_rows": 3242
+}
