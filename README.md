@@ -4,6 +4,9 @@
 
 Open [Trade1_Submission_Report.pdf](Trade1_Submission_Report.pdf) for the experiment design, results and limits. [Trade1_Final_Presentation.pptx](Trade1_Final_Presentation.pptx) contains the four-slide presentation with speaker notes. This package integrates the BTC/ETH backtest, reusable market-data format, artifact commitments, selective disclosure, preregistration and performance audit.
 
+Here to edit or download Slide: https://canva.link/pxrzcga0z29wkj4
+Here to edit or download Scripts: https://docs.google.com/document/d/1OaOJ27ovdV8iCGb8IUe592bf-OTnUXK_i5MVCIRh3d0/edit?usp=sharing
+
 ## Reproduce
 
 Requirements are Python 3.12, Node.js with npm (Node 22 LTS recommended), and OpenSSL on PATH. An internet connection is required to install dependencies. The experiments use the included frozen data and precompiled contract, and run on a local node after installation.
